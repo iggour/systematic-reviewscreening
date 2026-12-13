@@ -1,0 +1,18 @@
+# secrets
+config.py
+.env
+# full texts and their extracted text (copyright) and raw database exports (licence)
+*.pdf
+*.ris
+*.nbib
+fulltext/text/
+fulltext/text_layout_v1/
+fulltext/manual/
+fulltext/tdm/
+fulltext/epmc/
+# human working sheets with personal notes
+*verification*.xlsx
+*pilot_human*.xlsx
+__pycache__/
+.DS_Store
+.~*

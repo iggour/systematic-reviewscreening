@@ -1,0 +1,16 @@
+id,field,value,why
+6aca2d318a78,category,NDD,included for ADHD arm (human note)
+6d1add6a45ad,category,NDD,included for ASD arm (human note)
+900fa1572ef3,category,NDD,ASD/ADHD classification was a target (human note)
+dbab8253b81f,category,NDD,human: whole ABIDE I
+dbab8253b81f,condition,ASD,human: whole ABIDE I
+dbab8253b81f,age_criterion,dataset,human: whole ABIDE I
+dbab8253b81f,datasets,ABIDE I,human: whole ABIDE I
+1fd727369099,n_total,,human: counts are images not participants
+1fd727369099,n_cases,,human: counts are images not participants
+1fd727369099,n_controls,,human: counts are images not participants
+47069b5068ba,n_total,,human: counts are images not participants
+47069b5068ba,n_cases,,human: counts are images not participants
+47069b5068ba,n_controls,,human: counts are images not participants
+788e146eda2a,datasets,+facial Kaggle set,human: add dataset
+8bbaa077d4be,condition,+SCZ,human: add condition

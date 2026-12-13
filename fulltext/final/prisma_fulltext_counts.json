@@ -1,0 +1,30 @@
+{
+ "fulltext_sought": 1592,
+ "not_retrieved_or_unreadable": 70,
+ "assessed": 1522,
+ "excluded": {
+  "E3_NOT_PAEDIATRIC": 267,
+  "E8_PUBLISHED_AFTER_2025": 13,
+  "E5_PUBLICATION_TYPE": 17,
+  "E2_NOT_NEUROIMAGING": 25,
+  "E1_NOT_AI": 65,
+  "E4E_NO_TARGET_DISORDER": 40,
+  "E4F_OTHER_CONDITION": 4,
+  "E4B_EPILEPSY_NO_DEV_CAUSE": 1,
+  "E4A_ACQUIRED_INJURY": 7,
+  "E4D_PSYCHIATRIC_NON_NDD": 2
+ },
+ "included": 1081,
+ "included_by_category": {
+  "CBM": 80,
+  "IEM": 3,
+  "NDD": 967,
+  "NDD_OUTCOME": 31
+ },
+ "included_age_by_dataset": 351,
+ "included_verification": {
+  "decision_only": 719,
+  "full_field": 345,
+  "pilot_independent": 17
+ }
+}

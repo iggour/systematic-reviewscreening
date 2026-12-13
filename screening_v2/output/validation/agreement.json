@@ -1,0 +1,38 @@
+{
+  "n_double_screened": 350,
+  "reviewer_vs_reviewer": {
+    "kappa_3class_95CI": [
+      0.681,
+      0.61,
+      0.748
+    ],
+    "kappa_forward_vs_exclude_95CI": [
+      0.67,
+      0.593,
+      0.746
+    ],
+    "percent_agreement_forward_vs_exclude": 0.843,
+    "disagreements": 55,
+    "unresolved": 0
+  },
+  "llm_vs_human_consensus": {
+    "n": 350,
+    "kappa_forward_vs_exclude_95CI": [
+      0.894,
+      0.841,
+      0.941
+    ],
+    "sensitivity": 0.985,
+    "specificity": 0.926,
+    "TP_FN_TN_FP": [
+      133,
+      2,
+      199,
+      16
+    ],
+    "missed_by_llm_ids": [
+      "9fc409edba18",
+      "59384fc24126"
+    ]
+  }
+}

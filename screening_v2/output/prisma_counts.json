@@ -1,0 +1,20 @@
+{
+  "records_per_file": {
+    "embase_ovid_v3_20261208_n2475.ris": 2475,
+    "ieee_v3_20261209_n989_fullabstract.ris": 989,
+    "pubmed_v3_20261208_n1783.nbib": 1783
+  },
+  "records_total": 5247,
+  "duplicates_removed": 1436,
+  "unique_records": 3811,
+  "non_english": 22,
+  "country_assigned": 2873,
+  "country_source": {
+    "embase_correspondence": 2235,
+    "embase_first_affiliation_provisional": 39,
+    "none": 61,
+    "none_fulltext_needed": 862,
+    "pubmed_email_author": 283,
+    "pubmed_first_author_provisional": 331
+  }
+}
